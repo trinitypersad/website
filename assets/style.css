@@ -719,8 +719,9 @@ html {
 
 .card-front h3 {
     color: #6d597a;
-
+    font-size: 1.5rem !important;
     margin-bottom: 8px;
+    font-weight: bold;
 }
 
 .card-front span {
@@ -1591,6 +1592,16 @@ html {
     font-style: italic;
 
     line-height: 1.6;
+}
+
+.made-date {
+    margin-top: 15px;
+
+    color: #aa8db7;
+
+    font-size: 0.75rem;
+
+    font-style: italic;
 }
 
 .birthday-ending span {
